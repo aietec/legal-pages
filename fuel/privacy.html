@@ -20,7 +20,7 @@
   <main>
     <article>
       <h1>Politique de Confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 23 octobre 2026</p>
+      <p class="updated">Dernière mise à jour : 6 décembre 2026</p>
 
       <div class="highlight-box">
         <strong>En résumé :</strong> L'application <em>Prix des Carburants</em> respecte scrupuleusement votre vie privée. Elle ne requiert aucun compte utilisateur, ne revend aucune donnée personnelle et utilise votre position géographique uniquement en direct pour rechercher les stations-service autour de vous.
@@ -44,21 +44,23 @@
 
       <section>
         <h2>3. Publicités et recueil de consentement (Google UMP / AdMob)</h2>
-        <p>L'application est financée par la diffusion d'annonces publicitaires via la régie <strong>Google AdMob</strong>.</p>
+        <p>L'application est financée par la diffusion d'annonces publicitaires (bannières adaptatives et annonces avec récompense optionnelles avant l'export PDF / CSV) via la régie <strong>Google AdMob</strong>.</p>
         <p>Conformément au Règlement Général sur la Protection des Données (RGPD) et aux exigences de Google, l'application intègre le SDK <strong>Google User Messaging Platform (UMP)</strong> certifié IAB TCF v2.2 :</p>
         <ul>
           <li><strong>Recueil préalable :</strong> Lors du premier démarrage dans l'Espace Économique Européen (EEE) et au Royaume-Uni, une boîte de dialogue vous permet d'accepter, de refuser ou de paramétrer les finalités publicitaires et les partenaires publicitaires (cookies, identifiants publicitaires, personnalisation).</li>
-          <li><strong>Retrait ou modification du consentement à tout moment :</strong> Vous pouvez à tout moment revoir et modifier vos choix directement depuis l'application en ouvrant les <em>Paramètres</em> (bouton « Modifier » sur l'écran d'accueil) puis en cliquant sur <strong>« Gérer mes choix de confidentialité »</strong>.</li>
+          <li><strong>Retrait ou modification du consentement à tout moment :</strong> Vous pouvez à tout moment revoir et modifier vos choix directement depuis l'application en ouvrant <em>À propos</em> (icône ⚙ en haut à droite de l'écran d'accueil) puis en cliquant sur <strong>« Gérer mes choix de confidentialité »</strong>.</li>
           <li>Pour en savoir plus sur l'utilisation des données par Google, vous pouvez consulter la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de confidentialité de Google</a> ainsi que <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">les règles de confidentialité des partenaires Google</a>.</li>
         </ul>
       </section>
 
       <section>
         <h2>4. Données stockées localement sur votre appareil</h2>
-        <p>Pour votre confort d'utilisation, certaines informations sont conservées <strong>exclusivement sur la mémoire interne de votre smartphone</strong> (via SharedPreferences) et ne sont jamais transmises à des serveurs tiers :</p>
+        <p>Pour votre confort d'utilisation, certaines informations sont conservées <strong>exclusivement sur la mémoire interne de votre smartphone</strong> (via SharedPreferences et une base de données SQLite locale) et ne sont jamais transmises à des serveurs tiers :</p>
         <ul>
-          <li>Vos préférences de recherche (type de carburant favori, distance de recherche, capacité du réservoir, consommation en L/100 km).</li>
-          <li>Votre sélection de stations favorites (mémorisées localement).</li>
+          <li>Vos préférences de recherche (type de carburant, distance de recherche, filtres de services, mode de tri et villes récentes).</li>
+          <li>Vos <strong>profils de véhicules</strong> (nom, type de véhicule, carburant, capacité du réservoir et consommation en L/100 km).</li>
+          <li>Votre <strong>Carnet de pleins &amp; budget</strong> (dates, volumes, prix au litre, kilométrages et stations saisis), ainsi que les rapports PDF / CSV générés localement sur votre appareil.</li>
+          <li>Votre sélection de stations favorites ainsi que vos <strong>trajets enregistrés et récents</strong> (étapes A → B → C).</li>
           <li>Vos alertes de prix de carburant configurées et l'historique local des relevés quotidiens (conservé au maximum 90 jours pour le tracé de la courbe d'évolution).</li>
         </ul>
         <p>Ces données sont effacées automatiquement si vous désinstallez l'application ou si vous videz le cache/stockage de l'application depuis les réglages Android.</p>
@@ -71,6 +73,8 @@
           <li><strong>Les flux OpenData officiels :</strong> Données publiques gouvernementales sur les prix et horaires des carburants fournies par le Ministère de l'Économie (data.economie.gouv.fr).</li>
           <li><strong>Le serveur API AieTec (fuel.aietec.net) :</strong> Traitement des requêtes géographiques pour renvoyer la liste des stations les plus proches.</li>
           <li><strong>OpenStreetMap (osmdroid) :</strong> Affichage cartographique des fonds de plan pour visualiser les stations-service.</li>
+          <li><strong>Base Adresse Nationale (BAN — api-adresse.data.gouv.fr) :</strong> Service public français utilisé pour l'autocomplétion et le géocodage des villes et étapes de trajet que vous saisissez.</li>
+          <li><strong>OSRM (router.project-osrm.org) :</strong> Calcul du tracé routier, de la distance réelle et du temps de parcours vers une station ou le long d'un trajet multi-étapes (seules les coordonnées des points du trajet sont transmises le temps du calcul).</li>
         </ul>
       </section>
 
