@@ -4,62 +4,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — TossBeam</title>
-  <meta name="description" content="Privacy Policy for TossBeam, a local video-to-TV casting app by AIETEC.">
+  <meta name="description" content="Privacy Policy for TossBeam and tossbeam.aietec.net by AIETEC.">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <header>
     <a class="brand" href="index.html"><span class="icon">📺</span> TossBeam</a>
-    <nav aria-label="Main Navigation">
-      <a href="privacy.html" class="active">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="legal.html">Legal Notice</a>
+    <nav aria-label="Main navigation">
+      <a href="privacy.html" class="active">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="legal.html">Legal Notice</a>
       <a href="privacy_fr.html" hreflang="fr" lang="fr">Français</a>
     </nav>
   </header>
   <main>
     <article>
       <h1>Privacy Policy</h1>
-      <p class="updated">Application: TossBeam &bull; Updated: December 14, 2026</p>
-      <p>This Privacy Policy explains how <strong>TossBeam</strong> (the "App"), published by <strong>AIETEC</strong> ("we", "us"), handles information. TossBeam is built to cast local videos over your home Wi-Fi network without collecting personal data or uploading your files.</p>
+      <p class="updated">Application: TossBeam &amp; tossbeam.aietec.net &bull; Updated: December 19, 2026</p>
+      <p>This Privacy Policy explains how <strong>TossBeam</strong> (the "App") and the website <strong>tossbeam.aietec.net</strong>, published by <strong>AIETEC</strong> ("we", "us"), handle information. TossBeam is built to cast local videos over your home Wi-Fi network without uploading your files, showing ads, or tracking you.</p>
 
       <section>
-        <h2>1. Information we do not collect</h2>
-        <p>TossBeam does not require an account and does not ask for your name, email address, phone number or geographic location. We do not operate any cloud server that receives your videos, subtitles, playlists or browsing history. TossBeam contains <strong>no third-party advertising</strong> and <strong>no analytics or tracking SDKs</strong>.</p>
+        <h2>1. Information We Do Not Collect</h2>
+        <p>In free mode, TossBeam requires no account and does not ask for your name, email address, phone number, or geographic location. We do not operate any cloud server that receives your videos, subtitles, or playlists. The App and website contain <strong>no third-party advertising</strong> and <strong>no analytics or tracking SDKs</strong>.</p>
       </section>
 
       <section>
-        <h2>2. Permissions and how they are used</h2>
+        <h2>2. Permissions Used by the App</h2>
         <ul>
-          <li><strong>Local network / Wi-Fi &amp; Multicast:</strong> used exclusively on your local network to discover compatible TVs and streaming devices (via mDNS / Bonjour and SSDP / UPnP) and to stream selected video and subtitle files directly from your device's built-in local HTTP server to your TV.</li>
-          <li><strong>Files / Media picker:</strong> used only when you explicitly pick video or subtitle files on your device to add to your playlist.</li>
-          <li><strong>Foreground service &amp; Wake lock (Android):</strong> keeps the local streaming server active while a video is playing on your TV so playback does not drop when your screen turns off.</li>
-          <li><strong>Internet:</strong> used solely to verify and process optional TossBeam Pro in-app purchases via Google Play / App Store and RevenueCat.</li>
+          <li><strong>Local network / Wi-Fi &amp; Multicast</strong>: used exclusively on your local network to discover compatible TVs and receivers (mDNS / Bonjour and SSDP / UPnP) and stream selected video and subtitle files from the built-in local HTTP server to your TV.</li>
+          <li><strong>Files / Media picker</strong>: used only when you explicitly select video or subtitle files (or use "Open with TossBeam").</li>
+          <li><strong>Foreground service &amp; Wake lock (Android)</strong>: keeps the local streaming server active while casting so playback does not drop when your screen turns off.</li>
+          <li><strong>Internet</strong>: used solely to display localized pricing and process or verify optional <strong>TossBeam Pro</strong> purchases via Google Play, Stripe, and RevenueCat.</li>
         </ul>
       </section>
 
       <section>
-        <h2>3. Local data stored on your device</h2>
-        <p>TossBeam stores only local preferences on your device (such as your current playlist, autoplay preference and temporary HLS streaming segments while casting). Temporary streaming segments are automatically deleted when playback stops or when you close the App. All local data is removed when you uninstall the App or clear its storage.</p>
+        <h2>3. Local Data Stored on Your Device</h2>
+        <p>The App stores only local data required to operate: your playlist, theme/language/autoplay preferences, temporary HLS segments during casting (automatically deleted on stop or exit), and on Desktop the <code>web_billing_license.json</code> file caching your license status for offline use.</p>
+        <p>The <strong>tossbeam.aietec.net</strong> website uses browser <code>localStorage</code> solely to remember your preferred language and currency, with no advertising cookies or third-party trackers. Its <code>api/price.php</code> endpoint fetches and temporarily caches (1 hour) public product prices from RevenueCat without storing personal data.</p>
       </section>
 
       <section>
-        <h2>4. In-app purchases (Google Play, App Store &amp; RevenueCat)</h2>
-        <p>TossBeam offers a free 15-minute casting mode and an optional one-time purchase (<strong>TossBeam Pro</strong>) to unlock unlimited casting. Payments are processed directly by Google Play or Apple App Store; we never receive or see your payment card details.</p>
-        <p>To manage entitlements and restore purchases across devices, the App uses <strong>RevenueCat</strong>, which processes an anonymous app user ID, purchase history / entitlement status, and basic device information in accordance with its privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>. All communications with Google Play, Apple, and RevenueCat are encrypted in transit (HTTPS/TLS).</p>
+        <h2>4. TossBeam Pro Purchases (Google Play, Stripe &amp; RevenueCat)</h2>
+        <p>TossBeam offers a free 15-minute trial and an optional one-time purchase (<strong>TossBeam Pro</strong>):</p>
+        <ul>
+          <li><strong>Android (Google Play)</strong>: payments are processed by Google Play. RevenueCat processes an anonymous app user ID, purchase history, and entitlement status.</li>
+          <li><strong>Desktop (Linux, Windows, and direct macOS distribution)</strong>: when you voluntarily choose to buy or restore <strong>TossBeam Pro</strong>, we ask for your <strong>email address</strong>. It is sent over encrypted HTTPS/TLS to <strong>RevenueCat</strong> (as the license identifier <code>app_user_id</code>) and to <strong>Stripe Payments Europe, Ltd.</strong> (for secure payment processing and receipt delivery). We <strong>never see or store</strong> your payment card numbers.</li>
+        </ul>
+        <p>Privacy policies of our payment and entitlement processors:</p>
+        <ul>
+          <li>RevenueCat: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a></li>
+          <li>Stripe: <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">stripe.com/privacy</a></li>
+          <li>Google Play: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+        </ul>
+        <p><strong>Legal basis (GDPR)</strong>: contract performance (receipt delivery, license activation, and restoration) and legal/accounting obligations.</p>
       </section>
 
       <section>
-        <h2>5. Children's privacy</h2>
+        <h2>5. Children's Privacy</h2>
         <p>TossBeam is a general-audience utility intended for users aged 18 and older (or the age of majority in your jurisdiction) and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
       </section>
 
       <section>
-        <h2>6. Your rights (GDPR, CCPA &amp; similar laws)</h2>
-        <p>Because we do not store personal data about you on our own servers, we generally hold no personal information to access, export or delete. Regarding purchase records processed by Google, Apple or RevenueCat, you may exercise your rights directly with those providers or contact us at <a href="mailto:contact@aietec.net">contact@aietec.net</a> for assistance.</p>
+        <h2>6. Your Rights (GDPR, CCPA &amp; Similar Laws)</h2>
+        <p>Under GDPR and similar laws, you have the right to access, rectify, export, or request deletion of data tied to your purchase. For Desktop purchases (email address and license status stored with RevenueCat / Stripe), contact us at <a href="mailto:contact@aietec.net">contact@aietec.net</a> (excluding accounting records required to be kept by law). For Google Play purchases, you may also exercise your rights directly with Google.</p>
       </section>
 
       <section>
-        <h2>7. Changes to this policy</h2>
-        <p>We may update this Privacy Policy as TossBeam evolves (for example when launching on additional platforms). The date at the top indicates the latest revision.</p>
+        <h2>7. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as TossBeam evolves. The date at the top indicates the latest revision.</p>
       </section>
 
       <section>
@@ -69,7 +82,7 @@
     </article>
   </main>
   <footer>
-    <p>TossBeam — Android, iOS, macOS, Windows &amp; Linux</p>
+    <p>TossBeam — Linux, Windows &amp; Android (macOS &amp; iOS coming later)</p>
     <p>&copy; 2026 AIETEC. All rights reserved. <a href="privacy.html">Privacy</a> &bull; <a href="terms.html">Terms</a> &bull; <a href="legal.html">Legal Notice</a></p>
   </footer>
 </body>

@@ -4,62 +4,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Politique de confidentialité — TossBeam</title>
-  <meta name="description" content="Politique de confidentialité de TossBeam, application de diffusion vidéo locale vers TV par AIETEC.">
+  <meta name="description" content="Politique de confidentialité de TossBeam et du site tossbeam.aietec.net par AIETEC.">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <header>
     <a class="brand" href="index_fr.html"><span class="icon">📺</span> TossBeam</a>
     <nav aria-label="Navigation principale">
-      <a href="privacy_fr.html" class="active">Confidentialité</a><a href="terms_fr.html">Conditions</a><a href="legal_fr.html">Mentions légales</a>
+      <a href="privacy_fr.html" class="active">Confidentialité</a>
+      <a href="terms_fr.html">Conditions</a>
+      <a href="legal_fr.html">Mentions légales</a>
       <a href="privacy.html" hreflang="en" lang="en">English</a>
     </nav>
   </header>
   <main>
     <article>
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Application : TossBeam &bull; Mise à jour : 14 décembre 2026</p>
-      <p>La présente Politique de confidentialité explique comment <strong>TossBeam</strong> (l'« Application »), éditée par <strong>AIETEC</strong> (« nous »), traite les informations. TossBeam est conçue pour diffuser vos vidéos locales sur votre réseau Wi-Fi domestique sans collecter vos données personnelles ni téléverser vos fichiers.</p>
+      <p class="updated">Application : TossBeam &amp; site tossbeam.aietec.net &bull; Mise à jour : 19 décembre 2026</p>
+      <p>La présente Politique de confidentialité explique comment <strong>TossBeam</strong> (l'« Application ») et le site <strong>tossbeam.aietec.net</strong>, édités par <strong>AIETEC</strong> (« nous »), traitent vos informations. TossBeam est conçue pour diffuser vos vidéos locales sur votre réseau Wi-Fi domestique sans téléverser vos fichiers et sans publicité ni suivi.</p>
 
       <section>
         <h2>1. Données que nous ne collectons pas</h2>
-        <p>TossBeam ne nécessite aucun compte et ne demande ni votre nom, ni votre adresse email, ni votre position géographique. Nous n'exploitons aucun serveur cloud recevant vos vidéos, sous-titres ou listes de lecture. TossBeam ne contient <strong>aucune publicité</strong> et <strong>aucun SDK de suivi publicitaire ou analytique</strong>.</p>
+        <p>En utilisation gratuite, TossBeam ne nécessite aucun compte et ne demande ni votre nom, ni votre adresse e-mail, ni votre position géographique. Nous n'exploitons aucun serveur cloud recevant vos vidéos, sous-titres ou listes de lecture. L'Application et le site ne contiennent <strong>aucune publicité</strong> et <strong>aucun SDK de suivi publicitaire ou analytique</strong>.</p>
       </section>
 
       <section>
-        <h2>2. Autorisations utilisées</h2>
+        <h2>2. Autorisations utilisées par l'Application</h2>
         <ul>
-          <li><strong>Réseau local / Wi-Fi et Multicast :</strong> utilisés exclusivement sur votre réseau local pour découvrir les téléviseurs compatibles (mDNS / Bonjour et SSDP / UPnP) et diffuser les vidéos et sous-titres sélectionnés depuis le serveur HTTP local intégré vers votre TV.</li>
-          <li><strong>Sélecteur de fichiers / médias :</strong> utilisé uniquement lorsque vous sélectionnez explicitement des fichiers vidéo ou sous-titres à ajouter à votre liste.</li>
-          <li><strong>Service de premier plan et anti-veille (Android) :</strong> maintient la diffusion active pendant la lecture sur votre TV afin que le flux ne s'interrompe pas lors de la mise en veille de l'écran.</li>
-          <li><strong>Internet :</strong> utilisé uniquement pour vérifier et traiter l'achat intégré optionnel TossBeam Pro via Google Play / App Store et RevenueCat.</li>
+          <li><strong>Réseau local / Wi-Fi et Multicast</strong> : utilisés exclusivement sur votre réseau local pour découvrir les téléviseurs compatibles (mDNS / Bonjour et SSDP / UPnP) et diffuser les vidéos et sous-titres sélectionnés depuis le serveur HTTP local intégré vers votre TV.</li>
+          <li><strong>Sélecteur de fichiers / médias</strong> : utilisé uniquement lorsque vous sélectionnez explicitement des fichiers vidéo ou sous-titres (ou utilisez « Ouvrir avec TossBeam »).</li>
+          <li><strong>Service de premier plan et anti-veille (Android)</strong> : maintient la diffusion active pendant la lecture sur votre TV afin que le flux ne s'interrompe pas lors de la mise en veille de l'écran.</li>
+          <li><strong>Internet</strong> : utilisé uniquement pour afficher le tarif localisé, traiter ou vérifier l'achat optionnel <strong>TossBeam Pro</strong> via Google Play, Stripe et RevenueCat.</li>
         </ul>
       </section>
 
       <section>
-        <h2>3. Données stockées localement sur votre appareil</h2>
-        <p>L'Application stocke uniquement des préférences locales sur votre appareil (votre liste de lecture, l'option d'enchaînement automatique et les segments HLS temporaires pendant une diffusion). Les fichiers temporaires sont automatiquement supprimés à l'arrêt de la lecture ou à la fermeture de l'Application. Toutes les données locales sont effacées lors de la désinstallation.</p>
+        <h2>3. Données stockées localement</h2>
+        <p>L'Application enregistre uniquement sur votre appareil des données locales nécessaires à son fonctionnement : votre liste de lecture, vos préférences de thème/langue/lecture automatique, les segments HLS temporaires pendant une diffusion (supprimés automatiquement à l'arrêt ou à la fermeture) et, sur Desktop, le fichier <code>web_billing_license.json</code> mettant en cache le statut de votre licence pour un fonctionnement hors ligne.</p>
+        <p>Le site <strong>tossbeam.aietec.net</strong> utilise uniquement le <code>localStorage</code> de votre navigateur pour mémoriser votre langue et votre devise préférées, sans cookies publicitaires ni traceurs tiers. L'endpoint technique <code>api/price.php</code> récupère et met temporairement en cache (1 heure) les tarifs publics depuis RevenueCat sans stocker de données personnelles.</p>
       </section>
 
       <section>
-        <h2>4. Achats intégrés (Google Play, App Store &amp; RevenueCat)</h2>
-        <p>TossBeam propose une utilisation gratuite limitée à 15 minutes de diffusion ainsi qu'un achat unique optionnel (<strong>TossBeam Pro</strong>) permettant une diffusion illimitée. Le paiement est géré directement par Google Play ou l'App Store ; nous n'avons jamais accès à vos coordonnées bancaires.</p>
-        <p>Pour vérifier vos droits Pro et restaurer vos achats, l'Application utilise <strong>RevenueCat</strong>, qui traite un identifiant anonyme d'application, l'historique d'achat / le statut Pro et des informations techniques minimales, selon sa propre politique : <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>. Toutes les communications sont chiffrées en transit (HTTPS/TLS).</p>
+        <h2>4. Achats TossBeam Pro (Google Play, Stripe &amp; RevenueCat)</h2>
+        <p>TossBeam propose un essai gratuit de 15 minutes et un achat unique optionnel (<strong>TossBeam Pro</strong>) :</p>
+        <ul>
+          <li><strong>Android (Google Play)</strong> : le paiement est traité par Google Play. RevenueCat traite un identifiant anonyme d'application, l'historique d'achat et le statut Pro.</li>
+          <li><strong>Desktop (Linux, Windows, et macOS en distribution directe)</strong> : lorsque vous choisissez volontairement d'acheter ou de restaurer <strong>TossBeam Pro</strong>, nous vous demandons votre <strong>adresse e-mail</strong>. Elle est transmise de manière chiffrée (HTTPS/TLS) à <strong>RevenueCat</strong> (comme identifiant de licence <code>app_user_id</code>) et à <strong>Stripe Payments Europe, Ltd.</strong> (pour l'encaissement sécurisé et l'envoi de votre reçu). Nous n'avons <strong>jamais accès</strong> à vos numéros de carte bancaire.</li>
+        </ul>
+        <p>Politiques de confidentialité de nos prestataires de paiement et de gestion des licences :</p>
+        <ul>
+          <li>RevenueCat : <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a></li>
+          <li>Stripe : <a href="https://stripe.com/fr/privacy" target="_blank" rel="noopener noreferrer">stripe.com/fr/privacy</a></li>
+          <li>Google Play : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+        </ul>
+        <p><strong>Base légale (RGPD)</strong> : exécution du contrat (fourniture du reçu, activation et restauration de votre licence Pro) et obligations légales/comptables.</p>
       </section>
 
       <section>
-        <h2>5. Mineurs</h2>
-        <p>TossBeam est un utilitaire destiné à un public adulte (18 ans et plus) et ne vise pas les enfants de moins de 13 ans. Nous ne collectons sciemment aucune donnée personnelle concernant des mineurs.</p>
+        <h2>5. Protection des mineurs</h2>
+        <p>TossBeam est un utilitaire tout public destiné aux utilisateurs âgés de 18 ans et plus (ou de l'âge de la majorité dans votre juridiction) et ne s'adresse pas aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de données personnelles auprès de mineurs.</p>
       </section>
 
       <section>
-        <h2>6. Vos droits (RGPD et lois applicables)</h2>
-        <p>Comme nous ne détenons aucune donnée personnelle vous concernant sur nos serveurs, aucune donnée n'est conservée chez nous. Pour les données d'achat traitées par Google, Apple ou RevenueCat, vous pouvez exercer vos droits auprès de ces prestataires ou nous contacter à <a href="mailto:contact@aietec.net">contact@aietec.net</a>.</p>
+        <h2>6. Vos droits (RGPD, CCPA et lois similaires)</h2>
+        <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, de portabilité et de suppression des données liées à votre achat. Pour les achats Desktop (adresse e-mail et statut de licence associés dans RevenueCat / Stripe), vous pouvez exercer vos droits en nous écrivant à <a href="mailto:contact@aietec.net">contact@aietec.net</a> (hors pièces comptables soumises à une obligation légale de conservation). Pour les achats Google Play, vous pouvez également exercer vos droits directement auprès de Google.</p>
       </section>
 
       <section>
-        <h2>7. Modifications</h2>
-        <p>Nous pouvons mettre à jour cette politique lors de l'évolution de l'Application. La date en haut de page indique la dernière révision.</p>
+        <h2>7. Modifications de cette politique</h2>
+        <p>Nous pouvons mettre à jour cette Politique de confidentialité à mesure que TossBeam évolue. La date figurant en haut de page indique la dernière révision.</p>
       </section>
 
       <section>
@@ -69,7 +82,7 @@
     </article>
   </main>
   <footer>
-    <p>TossBeam — Android, iOS, macOS, Windows &amp; Linux</p>
+    <p>TossBeam — Linux, Windows &amp; Android (macOS &amp; iOS à venir)</p>
     <p>&copy; 2026 AIETEC. Tous droits réservés. <a href="privacy_fr.html">Confidentialité</a> &bull; <a href="terms_fr.html">Conditions</a> &bull; <a href="legal_fr.html">Mentions légales</a></p>
   </footer>
 </body>
